@@ -5,4 +5,4 @@
 - 可自由[添加新的页面](https://github.com/Coolapk-Fan/wiki/wiki/_new)（Page）
 - 龟速施工中……来帮帮忙呗！？
 # 友情链接
-- [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
+- [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
