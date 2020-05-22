@@ -1,3 +1,5 @@
+![图片](https://s1.ax1x.com/2020/05/22/YO5WWV.md.jpg)
+
 # Welcome to the 酷安wiki
 - 一个**人人可编辑**的酷安百科全书
 - 参与编辑只需要 [GitHub账号](https://help.github.com/cn/github/getting-started-with-github/signing-up-for-a-new-github-account)
