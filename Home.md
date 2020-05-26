@@ -13,7 +13,7 @@
 # 友情链接
 - [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
 
-# 一些来自官方的内容
+# 一些[来自官方的内容](https://github.com/Coolapk-Fan/wiki/wiki/%E4%B8%80%E4%BA%9B%E6%9D%A5%E8%87%AA%E5%AE%98%E6%96%B9%E7%9A%84%E5%86%85%E5%AE%B9)
 ### [酷安2018年度酷友榜Top50 - 酷安网](https://www.coolapk.com/h5/kuyou_top_50)
 ### [酷安大事记_酷安网（官方）](https://web.archive.org/web/20170606130515/http://coolapk.com/about/history.html)
 - 2012-10-19： “酷市场”2.0全新版本发布，新版增加二维码扫描下载、云安装、通知提醒等功能，全新版本，全新体验。
@@ -27,3 +27,6 @@
 - 2010-08-24： Pageview突破5万。
 - 2010-07-28： Pageview突破3万。开始与众多应用建立应用发布合作关系。
 - 2010-04-15： 酷安网上线试运行。国内首创手机二维码扫描下载方式。网址：http://www.coolapk.com
+### [视频 | 酷安小编访谈《创业9年，关于酷安，你有所不知的事。》](https://www.bilibili.com/video/BV1P4411J7Go)
+作者@居民开关 2019-05-15
+
