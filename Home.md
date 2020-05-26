@@ -13,7 +13,7 @@
 # 友情链接
 - [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
 
-# 杂项
+# 一些来自官方的内容
 ### [酷安2018年度酷友榜Top50 - 酷安网](https://www.coolapk.com/h5/kuyou_top_50)
 ### [酷安大事记_酷安网（官方）](https://web.archive.org/web/20170606130515/http://coolapk.com/about/history.html)
 - 2012-10-19： “酷市场”2.0全新版本发布，新版增加二维码扫描下载、云安装、通知提醒等功能，全新版本，全新体验。
