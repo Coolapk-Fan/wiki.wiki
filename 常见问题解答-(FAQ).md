@@ -24,3 +24,6 @@ https://github.com/Coolapk-Fan/wiki/wiki/%E7%B2%89%E4%B8%9D%E6%95%B0%E6%8E%92%E8
 - 好物安利系列 part.2 #有趣的Airpods保护壳#
 - 好物安利系列 part.1 #好用的桌面台灯#
 ![Ycv0fA.jpg](https://s1.ax1x.com/2020/05/16/Ycv0fA.jpg)
+
+### 旧版本如何关闭升级的弹框提醒？如何忽略更新？
+待补充
