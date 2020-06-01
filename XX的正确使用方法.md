@@ -4,7 +4,7 @@
 ## 错误示范
 
 # 图文的正确使用
-https://www.coolapk.com/feed/17015696
+https://www.coolapk.com/feed/17015696?shareKey=NGZmMDY1MTYxYzc4NWVkNTAzODA
 ## 错误示范
 
 # 关注的正确使用
