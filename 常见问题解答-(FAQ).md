@@ -1,5 +1,5 @@
 ### 怎么升级？
-待补充
+[经验计算规则](https://github.com/Coolapk-Fan/wiki/wiki/%E7%BB%8F%E9%AA%8C%E8%AE%A1%E7%AE%97%E8%A7%84%E5%88%99)
 
 ### 我的动态怎么没了？
 可能包含违规内容被系统折叠，可联系小编解除
