@@ -23,3 +23,6 @@ https://www.coolapk.com/feed/17015696?shareKey=NGZmMDY1MTYxYzc4NWVkNTAzODA
 # 应用集的正确使用
 
 # 发现的正确使用
+
+# 看看号的正确使用
+一条被折叠等操作的动态会占用“精选”中的一个置顶位（最多可置顶三条动态）
