@@ -16,6 +16,8 @@ https://www.coolapk.com/feed/17015696?shareKey=NGZmMDY1MTYxYzc4NWVkNTAzODA
 ## 错误示范
 
 # 关注的正确使用
+### 如何关注@admin
+### 如何关注@酷安小秘书
 
 # 私信的正确使用
 - 在对方没有回复之前，只能发送3条消息，超出三条会提示“休息一下，等对方回应了再聊吧”
