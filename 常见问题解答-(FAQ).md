@@ -1,3 +1,6 @@
+### 酷安折叠词都有哪些？
+不要试探折叠机制！不要尝试探究折叠机制！！
+
 ### 怎么升级？
 [经验计算规则](https://github.com/Coolapk-Fan/wiki/wiki/%E7%BB%8F%E9%AA%8C%E8%AE%A1%E7%AE%97%E8%A7%84%E5%88%99)
 
