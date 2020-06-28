@@ -1,4 +1,4 @@
-https://apps.apple.com/cn/app/%E9%85%B7%E5%AE%89-%E5%8F%91%E7%8E%B0%E7%A7%91%E6%8A%80%E6%96%B0%E7%94%9F%E6%B4%BB/id1422581869
+‎以下内容来源：[App Store 上的“酷安 - 发现科技新生活”](https://apps.apple.com/cn/app/%E9%85%B7%E5%AE%89-%E5%8F%91%E7%8E%B0%E7%A7%91%E6%8A%80%E6%96%B0%E7%94%9F%E6%B4%BB/id1422581869)
 
 # 2.6.4 2020年5月26日
 - 修复了水印设置偶尔不生效的问题
