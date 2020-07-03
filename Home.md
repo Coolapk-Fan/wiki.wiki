@@ -14,6 +14,7 @@
 
 # 友情链接
 - [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
+- [萌娘百科 - 酷安娘](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
 - [大海的页面](https://www.1dm.top/)
 - [某部落格](https://www.lihuablog.tk/)
 
