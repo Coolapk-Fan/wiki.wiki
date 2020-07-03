@@ -4,13 +4,7 @@
 - 一个**人人可编辑**的酷安百科全书
 - **点击右侧或底部（手机版式）的`Show N more pages…`查看所有页面！**
 - **内容存在时效性**
-- 参与编辑只需要 [GitHub 账号](https://help.github.com/cn/github/getting-started-with-github/signing-up-for-a-new-github-account)
-- 使用 [Markdown 语法](https://www.runoob.com/markdown/md-tutorial.html)
-- **登入账号后**，可自由[添加新的页面](https://github.com/Coolapk-Fan/wiki/wiki/_new)（Page）
-- **登入账号后**，编辑已有页面只需点击页面上方的「Edit」按钮
 - 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki)吧！
-- 感谢各位朋友的参与！
-- **页面（Page）的标题勿随意更改**
 
 # 友情链接
 - [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
@@ -37,3 +31,11 @@
 
 # 查看更多页面
 **点击右侧或底部（手机版式）的`Show N more pages…`查看所有页面！**
+
+# 参与贡献
+- 参与编辑只需要 [GitHub 账号](https://help.github.com/cn/github/getting-started-with-github/signing-up-for-a-new-github-account)
+- 使用 [Markdown 语法](https://www.runoob.com/markdown/md-tutorial.html)
+- **登入账号后**，可自由[添加新的页面](https://github.com/Coolapk-Fan/wiki/wiki/_new)（Page）
+- **登入账号后**，编辑已有页面只需点击页面上方的「Edit」按钮
+- 感谢各位朋友的参与！
+- **页面（Page）的标题勿随意更改**
