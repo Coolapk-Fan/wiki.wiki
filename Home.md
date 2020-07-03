@@ -4,7 +4,7 @@
 - 一个**人人可编辑**的酷安百科全书
 - **点击右侧或底部（手机版式）的`Show N more pages…`查看所有页面！**
 - **内容存在时效性**
-- 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki)吧！
+- 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE)吧！
 
 # 友情链接
 - [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
