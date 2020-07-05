@@ -1,4 +1,4 @@
-![图片](https://s1.ax1x.com/2020/05/22/YO5WWV.md.jpg)
+![头图封面](https://i.loli.net/2020/07/05/s5WwakEIteGFR9K.png)
 
 # Welcome to the 酷安wiki
 - 一个**人人可编辑**的酷安百科全书
