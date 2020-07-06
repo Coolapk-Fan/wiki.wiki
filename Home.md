@@ -7,8 +7,10 @@
 - 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE)吧！
 
 # 友情链接
-- [酷安 Wiki | Fandom](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
-- [萌娘百科 - 酷安娘](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
+- [**酷安 Wiki | Fandom**](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
+- [酷安娘 - 萌娘百科](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
+- [酷安 - Wikipedia](https://zh.wikipedia.org/wiki/%E9%85%B7%E5%AE%89)
+- [Tangent-90/Coolapk-UWP: 酷安第三方UWP客户端](https://github.com/Tangent-90/Coolapk-UWP)
 - [大海的页面](https://www.1dm.top/)
 - [某部落格](https://www.lihuablog.tk/)
 
