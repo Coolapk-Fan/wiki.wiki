@@ -6,6 +6,10 @@
 - **内容存在时效性**
 - 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE)吧！
 
+# 公告
+- <https://coolapk-fan.github.io/wiki>为避免酷安限制，域名变更中  
+- 近期高频页面<https://coolapk-fan.github.io/wiki/EXP.html> 暂时无法访问  
+
 # 友情链接
 - [**酷安 Wiki | Fandom**](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
 - [酷安娘 - 萌娘百科](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
