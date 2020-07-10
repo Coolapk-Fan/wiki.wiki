@@ -1,9 +1,9 @@
 > 说明：常规字体部分来自官方更新日志。*斜体部分是额外补充，* **加粗是重要更新或强调。** 
-
+>
 > 标题命名规范：版本名_版本号 或 版本名(版本号)
-
+>
 > 日期：日期指的是更新日期
-
+>
 > 来源：搜索引擎快照、网页存档、站内动态/评论、酷安应用评论区搜索“更新日志”等关键词、各版本反馈话题中搜索“更新”等关键词、站外网友记录……
 
 
@@ -172,7 +172,8 @@ https://web.archive.org/web/20200129042514/https://coolapk.com/apk/com.coolapk.m
 # 酷安_10.0.1-beta1_2001171	
 									
 # 酷安_10.0_2001161	
-https://web.archive.org/web/20200305185127/https://coolapk.com/apk/com.coolapk.market V10正式版 	
+https://web.archive.org/web/20200305185127/https://coolapk.com/apk/com.coolapk.market  
+V10正式版   	
 -----酷安V10来了-----  
 - 全新设计风格，UI大革新，颜值即正义  
 - 数码吧大升级，更多数码装备等你讨论  
@@ -195,10 +196,9 @@ https://www.coolapk.com/feed/15880179
 https://www.coolapk.com/feed/15828996	
 									
 # 酷安_10.0-beta5_2001091
-酷安-V10-公测版
-https://www.coolapk.com/feed/15812527
-2020年1月9日
-久 等 了 酷安V10正式公测啦
+酷安-V10-公测版  2020年1月9日
+https://www.coolapk.com/feed/15812527  
+久 等 了 酷安V10正式公测啦  
 - 全新设计风格，UI大革新，颜值即正义
 - 数码吧大升级，更多数码装备等你讨论
 - 全新应用点评，评分时还能写出理由哦
@@ -374,9 +374,9 @@ https://web.archive.org/web/20190509150429/https://www.coolapk.com/apk/com.coola
 # 酷安_9.0.0-RC2_1901211	
 									
 # 酷安_9.0.0-RC1_1901171	
-https://www.coolapk.com/feed/9841692 
-V9公测版
-1. 全新V9首页，频道分类一目了然；
+https://www.coolapk.com/feed/9841692  
+*V9公测版*   
+1. 全新V9首页，频道分类一目了然；  
 2. 新增手机吧，机友干货，真实点评，尽在酷安手机吧；
 3. 收藏单上线，优质收藏，任性分组，拯救你的强迫症；
 4. 修复已知问题，继续优化体验，V9 更多优化等你发掘。	
@@ -560,7 +560,7 @@ https://web.archive.org/web/20170519044324/http://www.coolapk.com:80/apk/com.coo
 - 其他上百处细节的优化和修复
 											
 # 酷安_7.7_1704183
-https://web.archive.org/web/20170420020317/http://www.coolapk.com/apk/com.coolapk.market	
+https://web.archive.org/web/20170420020317/http://www.coolapk.com/apk/com.coolapk.market  
 - + 快速插入/新建 话题
 - + 全新设计发现、应用集、链接转发样式
 - + 全新设计动态发布页
@@ -650,7 +650,7 @@ https://web.archive.org/web/20161116055747/http://coolapk.com/apk/com.coolapk.ma
 - 皮肤新增自定义颜色代码
 										
 # 酷安_7.0.0_1611112
-https://web.archive.org/web/20161116055747/http://coolapk.com/apk/com.coolapk.market
+https://web.archive.org/web/20161116055747/http://coolapk.com/apk/com.coolapk.market  
 酷市场v7如约来临，全新界面，新增多项功能，我们可以和酷友更好的搞基，真正发现应用的乐趣。  
 - 1、更名为酷安，我们向社区又更进了一步
 - 2、全新界面（有底栏，可自动隐藏）
@@ -748,11 +748,10 @@ https://web.archive.org/web/20160113010943/http://www.coolapk.com/apk/com.coolap
 
 			
 # 酷市场_5.5.8_1508180
-https://web.archive.org/web/20150831163048/http://www.coolapk.com:80/apk/com.coolapk.market
- V5最后一个版本
-修复Android M Preview3下无法免Root自动装的问题
-【国内首家率先支持Android 6.0免Root自动装的市场】  
-下载：http://dl.coolapkmarket.com/down/apk_client/v5/CoolMarket-5.5.8.apk
+https://web.archive.org/web/20150831163048/http://www.coolapk.com:80/apk/com.coolapk.market  
+ *V5最后一个版本*  
+修复Android M Preview3下无法免Root自动装的问题【国内首家率先支持Android 6.0免Root自动装的市场】  
+*下载：http://dl.coolapkmarket.com/down/apk_client/v5/CoolMarket-5.5.8.apk*
 											
 # 酷市场_5.5.6_1508070
 https://web.archive.org/web/20150810171100/http://www.coolapk.com:80/apk/com.coolapk.market
