@@ -44,4 +44,4 @@ https://www.coolapk.com/page?url=V8_HUODONG_KUANMENGXIN_20200608
 - **登入账号后**，可自由[添加新的页面](https://github.com/Coolapk-Fan/wiki/wiki/_new)（Page）
 - **登入账号后**，编辑已有页面只需点击页面上方的「Edit」按钮
 - 感谢各位朋友的参与！
-- **页面（Page）的标题勿随意更改**
+- **页面（Page）的标题勿随意更改**，可能会影响外链
