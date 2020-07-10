@@ -542,7 +542,7 @@ https://www.coolapk.com/feed/6018127?shareKey=MjYxOGE4MDBjMmMwNWYwNjg5MTU
 - 优化 界面显示效果
 - 新增 **注销账号功能**（帮助与反馈 - 常见问题）
 										
-# 8.1.0_1803162
+# 8.1_1803162
 https://www.coolapk.com/feed/5819652
 - 优化 业界良心，率先支持Android P 
 - 新增 57个表情，酷安斗图更畅快 
@@ -551,7 +551,11 @@ https://www.coolapk.com/feed/5819652
 - 新增 支持调起QQ客户端登录 
 - 优化 应用集的展示与编辑	
 										
-# 8.1.0-beta2_1803131	
+# 8.1-beta2_1803131
+https://www.coolapk.com/feed/5800786	
+- 修复 回复中无法插入图片的问题 
+- 优化 应用集的展示与编辑 
+- 优化 看看号文章的跳转逻辑
 
 # 8.1-beta
 https://www.coolapk.com/feed/5759451
