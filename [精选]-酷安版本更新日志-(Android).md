@@ -508,7 +508,8 @@ https://www.coolapk.com/feed/7831073
 其他 多达几十处页面优化	  	
 								
 # 8.7.0-beta1_1808151
-https://www.coolapk.com/feed/7831073
+https://www.coolapk.com/feed/7831073  
+https://www.coolapk.com/feed/7752580  
 - 全新动态样式！全面优化浏览体验，刷酷安，就是这么爽!  
 - **用户等级系统开放**！是大佬是萌新,一眼就了解!  
 - 全新问答、全新分享。。。全是新的,就像全新版本一样!  	
