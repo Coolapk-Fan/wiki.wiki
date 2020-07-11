@@ -667,8 +667,10 @@ https://www.coolapk.com/feed/5207377
 *闪退（V10年代）*			
 							
 # 8.0.0-beta_1712263
-https://www.coolapk.com/feed/5052656
-*疑似翻车，无法登录*			
+V8内测版  
+https://www.coolapk.com/feed/5052656  
+https://www.coolapk.com/feed/5020092  
+*V10年代已无法登录*  			
 							
 # 7.9.7_1708181		
 									
