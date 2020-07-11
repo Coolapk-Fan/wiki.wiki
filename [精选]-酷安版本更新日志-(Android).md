@@ -669,7 +669,7 @@ https://www.coolapk.com/feed/5207377
 # 8.0.0-beta_1712263
 V8内测版  
 https://www.coolapk.com/feed/5052656  
-https://www.coolapk.com/feed/5020092  
+[一张贴让你看懂酷安V8内测的变化](https://www.coolapk.com/feed/5020092)    
 *V10年代已无法登录*  			
 							
 # 7.9.7_1708181		
