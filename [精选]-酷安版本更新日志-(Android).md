@@ -4,7 +4,7 @@
 >
 > 日期：日期指的是更新日期
 >
-> 来源：搜索引擎快照、网页存档、站内动态/评论、酷安应用评论区搜索“更新日志”等关键词、各版本反馈话题中搜索“更新”等关键词、@酷安官方公告 动态搜索“更新”、站外网友记录……
+> 来源：搜索引擎快照、网页存档、站内动态/评论、酷安应用评论区搜索“更新日志”等关键词、各版本反馈话题中搜索“更新”等关键词、@酷安官方公告 动态搜索“更新”、站外网友记录、通过搜索引擎搜索title“酷安(com.coolapk.market) - <版本号> - 应用 - 酷安网”……
 >
 > 鸣谢：感谢酷友 [@Geeyun_JY3](http://www.coolapk.com/u/1060621) 提供的部分更新日志
 
@@ -121,6 +121,7 @@ https://www.coolapk.com/feed/18490597 4月30日
 - 优化通知推送，更新推送SDK据说支持统一推送了，大家试试看
 
 # 10.1
+[百度快照](http://cache.baiducontent.com/c?m=9d78d513d9d431db4f9a97690c66c0161b43f0632bd7a144228b8449e3735b36506793ea7a7f4e13d2b52f2558b8482cfdf0416536737fe4db91df0ccabbe33f2ff93035000b863705d368acc95124b137902dfeae69e4adf04384aea4c4df2544bc52120984e7fd5b1765cb78f06526e3d08e48644860cefa4766e858073eef2157c647eee1427976f7e1a95658846a8e6e4bd1e977f12913c60eb95a5e6153a03be0550c7863a21630ff336c59cdf60ea573644624bd43ae&p=9b7fd116d9c105e80ebd9b7d0d1091&newp=c2759a46d6c513b518be9b7c535d9d231610db2151d4db1e6b82c825d7331b001c3bbfb42328160ed4c6786506ad4b5deaf73675370923a3dda5c91d9fb4c57479da3d74&s=8f14e45fceea167a&user=baidu&fm=sc&query=%BF%E1%B0%B2%28com%2Ecoolapk%2Emarket%29+%2D+10%2E1+%2D+%D3%A6%D3%C3+%2D+%BF%E1%B0%B2%CD%F8&qid=8db2b7dd00026c99&p1=2)
 - 新增 头条动态自定义屏蔽，随心屏蔽你不喜欢的话题、应用与关键词
 - 新增 我的**等级经验进度条**，升级进度一目了然
 - 新增 支持跟随三星和魅族的夜间模式
@@ -674,7 +675,11 @@ https://www.coolapk.com/feed/5052656
 							
 # 7.9.7_1708181		
 									
-# 7.9.5_1707183	
+# 7.9.5_1707183
+[百度快照](http://cache.baiducontent.com/c?m=9f65cb4a8c8507ed19fa950d100b92235c4380146d8a8d4b2c96ca5f93130a1c187bb0f97e3f41598cd27c1050f21402b9b26f6537747fe4db91df0ccabae66c38895134671cf14605d36eacdc46219560cd05feae6fa7fbb126d6f39285d04323be44727997f1fb4d7016dd1ff0033192f7c417025e60aded4772fe292674c27d57b737aaa26b7906f1e1dd2b5bc25a8f3251cef873a73e63a213d5081a5453a03aa608202532f74e57e8444a13939b5ff02b095723c15fb2c9c7a1eb399bdc9c26988bdcd92e8213e2d29cf866337145fa54a9abcba53d155272addda915d333cced9cb85b9914c0112cad2c00381fc4&p=9f769a478c9d17bc08e2952b5a&newp=9a769a479e934eae0eb7dc286153d8274e39806238d5c44324b9d71fd325001c1b69e7b121251601d5c07c6606a8495ce1f43d76341766dada9fca458ae7c460&s=cfcd208495d565ef&user=baidu&fm=sc&query=%BF%E1%B0%B2%28com%2Ecoolapk%2Emarket%29+%2D+10%2E0%2E4+%2D+%D3%A6%D3%C3+%2D+%BF%E1%B0%B2%CD%F8&qid=bd129e1500005874&p1=7)
+1. 支持网页扫描二维码跳转到酷安APP对应页面（需要搭配新网站使用，敬请期待）
+2. 优化应用吧跳转到其他市场的展示（更符合手机浏览）
+3. 修复部分机型看图片闪退的问题	
 
 # 7.9.4
 https://web.archive.org/web/20170717095125/http://www.coolapk.com/apk/com.coolapk.market 2017-06-30
@@ -737,6 +742,20 @@ https://web.archive.org/web/20170420020317/http://www.coolapk.com/apk/com.coolap
 # 7.5.0_1703162		
 									
 # 7.4.0_1702202
+[百度快照](http://cache.baiducontent.com/c?m=9f65cb4a8c8507ed19fa950d100b92235c4380146d8a8d4b2c96ca5f93130a1c187bb0f97e3f41598cd27c1050f21402b9b26f6537747fe4db91df0ccabae67c6fd57823716ac600539445f99c127e9d77c61efeae6fe7adf04590b9d2a4da4016971353759780ff4d7717dd6e800341e1b1e948025f61ebb06f72fe296029e83441c616a4bd6c7906f1a59f055bc25ac7616680ae45ef6d52ec44e2081b5553a03da6092131309658278e473f13939b4ae75d6e4153b45fb2c9d6b69c5f8dacec26988bdcaf59826097d29cf8663174458c24a9dabca53d155202afddde67d342c8ed9bb95be864c0605ead2d76386abe7ce5f49823f8&p=913ec54ad1c309e602f3c7710f48&newp=843e832985cc43b909bd9b790d6492695d0fc20e3ad6d201298ffe0cc4241a1a1a3aecbf2d241501d6c476620aab435deff532743d0034f1f689df08d2ecce7e39d9&s=cfcd208495d565ef&user=baidu&fm=sc&query=%BF%E1%B0%B2%28com%2Ecoolapk%2Emarket%29+%2D+10%2E0%2E4+%2D+%D3%A6%D3%C3+%2D+%BF%E1%B0%B2%CD%F8&qid=bd129e1500005874&p1=9)
+- 新增 热门搜索、实时搜索联想
+- 新增 浏览历史
+- 新增 通知可删除、可拖拽清除未读
+- 新增 同机型动态
+- 新增 开源相关
+- 增加 通知栏已安装开关
+- 修复 状态栏颜色
+- 修复 表情每行居中对齐
+- 修复 MIUI某些机型应用集FC的问题
+- 修复 应用集提交时点评错位的问题
+- 优化 图片选择
+- 优化 酷图相关
+- 其他的性能调优和BUG修复
 											
 # 7.3.2_1701250	
 https://web.archive.org/web/20170125204644/http://coolapk.com:80/apk/com.coolapk.market	
@@ -748,8 +767,9 @@ https://web.archive.org/web/20170125204644/http://coolapk.com:80/apk/com.coolapk
 - 修复 修改头像后的刷新问题
 - 优化 应用集的回复
 - 优化 从app直接添加到新应用集的交互逻辑
-- 优化 点赞未及时更新的问题
+- 优化 点赞未及时更新的问题  
 - 修复几个小bug  
+--  
 祝大家春节快乐！		
 
 # 7.3.1_1701231	
