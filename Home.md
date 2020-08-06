@@ -37,6 +37,9 @@ https://www.coolapk.com/page?url=V8_HUODONG_KUANMENGXIN_20200608
 - 2010-04-15： 酷安网上线试运行。国内首创手机二维码扫描下载方式。网址：http://www.coolapk.com
 ### [视频 | 酷安小编访谈《创业9年，关于酷安，你有所不知的事。》](https://www.bilibili.com/video/BV1P4411J7Go)
 作者@居民开关 2019-05-15
+### 视频｜酷安小编答酷友提问 2020-1-21
+视频标题：8W粉的酷安数码2019年赚了多少钱？| 在线拜年 | AKI跑步【酷安日常】    
+链接：https://www.bilibili.com/video/BV1yJ41177sg （约2分31秒处）
 
 # 查看更多页面
 **点击右侧或底部（手机版式）的`Show N more pages…`查看所有页面！**
