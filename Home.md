@@ -7,7 +7,8 @@
 - 快来[参与贡献](https://github.com/Coolapk-Fan/wiki/wiki#%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE)吧！
  
 # 公告
-暂时还没有公告
+- 尽量避免由于信息时效性而带来的页面频繁修改问题
+- 具有争议、不合适内容需予以修改或删除
 
 # 友情链接
 - [**酷安 Wiki | Fandom**](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
