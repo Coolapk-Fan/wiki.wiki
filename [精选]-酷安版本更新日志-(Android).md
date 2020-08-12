@@ -480,7 +480,7 @@ https://web.archive.org/web/20190107155008/https://www.coolapk.com/apk/com.coola
 
 # 8.9.0-beta3_1812181		
 								
-# 8.9.0-beta2_1812772	
+# 8.9.0-beta2_1812172	
 
 # 8.9-beta	
 https://www.coolapk.com/feed/9153628
