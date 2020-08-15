@@ -19,7 +19,7 @@ https://www.coolapk.com/feed/17015696?shareKey=NGZmMDY1MTYxYzc4NWVkNTAzODA
 ### 如何关注@admin
 关注 @ADMIN 或 @ADmin 或 @aDmIn ……
 ### 如何关注@酷安小秘书
-@酷安小秘书： https://www.coolapk.com/feed/18221454?shareKey=YmFiOTllNmQ4OTM1NWYzMDg5OWY，在此动态里点击关注即可
+@酷安小秘书： https://www.coolapk.com/feed/18221454?shareKey=YmFiOTllNmQ4OTM1NWYzMDg5OWY ，在此动态里点击关注即可
 
 # 私信的正确使用
 - 在对方没有回复之前，只能发送3条消息，超出三条会提示“休息一下，等对方回应了再聊吧”
