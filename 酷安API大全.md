@@ -1,3 +1,3 @@
 |功能|API|
 |---|---|
-|个人主页|<https://api.coolapk.com/v6/user/profile?uid=>|
+|个人主页|<https://api.coolapk.com/v6/user/space?uid=>|
