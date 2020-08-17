@@ -1,5 +1,6 @@
 |功能|API|请求方法|
 |---|---|---|
+|登录|<submit=1&requestHash={}&login={账号}&password={密码}&captcha={验证码}&randomNumber={}>|POST|
 |个人主页|<https://api.coolapk.com/v6/user/space?uid={UID}>|GET|
 |关注列表|<https://api.coolapk.com/v6/user/followList?uid={UID}>|GET|
 |粉丝列表|<https://api.coolapk.com/v6/user/fansList?uid={UID}>|GET|
