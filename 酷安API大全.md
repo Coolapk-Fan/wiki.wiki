@@ -1,6 +1,6 @@
 |API站点|请求表头|
 |---|---|
-|<account.coolapk.com>||
+|account.coolapk.com||
 
 |功能|API|请求方法|
 |---|---|---|
