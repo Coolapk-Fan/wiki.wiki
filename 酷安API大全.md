@@ -1,3 +1,7 @@
+|API站点|请求表头|
+|---|---|
+|<account.coolapk.com>||
+
 |功能|API|请求方法|
 |---|---|---|
 |登录|<https://account.coolapk.com/auth/loginByCoolapk？submit=1&requestHash={}&login={账号}&password={密码}&captcha={验证码}&randomNumber={}>|POST|
