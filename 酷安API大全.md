@@ -1,4 +1,4 @@
-|功能|API|请求方法|请求报头|请求主体|响应报头|响应主体|
+|功能|API|请求方法|请求头|请求主体|响应头|响应主体|
 |---|---|---|---|---|---|---|
 |登录|<https://account.coolapk.com/auth/loginByCoolapk？submit=1&requestHash={}&login={账号}&password={密码}&captcha={验证码}&randomNumber={}>|POST|||||
 |个人主页|<https://api.coolapk.com/v6/user/space?uid={UID}>|GET|||||
@@ -8,3 +8,4 @@
 |用户图文|<https://api.coolapk.com/v6/user/htmlFeedList?uid={UID}>|GET|||||
 |信息编辑|<https://api.coolapk.com/v6/account/changeProfile>|GET|||||
 |背景封面编辑|<http://coolapk-oss-avatar.oss-cn-hangzhou.aliyuncs.com/cover/{时间戳前1-2位}/{时间戳前3-4位}/{时间戳前5-6位}/{UID}_{秒时间戳}.jpg>|PUT|||||
+|检查更新|<https:/api.coolapk.com/v6/apk/checkUpdate?coolmarket_beta={0,1}>|POST|User-Agent: {UA}<br>X-Requested-With: XMLHttpRequest<br>X-Sdk-Int: 22<br>X-Sdk-Locale: zh-CN<br>X-App-Id: com.coolapk.market<br>X-App-Token: {酷安Token}<br>X-App-Version: {酷安版本}<br>X-App-Code: {酷安内部版本号}<br>X-Api-Version: {酷安大版本}<br>X-App-Device: {}<br>X-Dark-Mode: 0<br>Content-Type: multipart/form-data; boundary={boundary}<br>Content-Length: {}<br>Host: api.coolapk.com<br>Connection: Keep-Alive<br>Accept-Encoding: gzip<br>Cookie: uid={UID}; username={UserName}; token={Token}<br>||||
