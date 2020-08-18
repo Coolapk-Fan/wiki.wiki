@@ -1,12 +1,12 @@
-# Api获取方法
+# 酷安Api获取方法
 简单粗暴--抓包
 ## 已Root抓包
 将抓包软件的CA证书安装为系统证书，如已安装为用户证书：将/data/misc/user/0/cacerts-added/下的证书移至/system/etc/security/cacerts/
 ## 无Root抓包
-使用虚拟姬  
+使用虚拟姬安装可使用Root权限的ROM  
 虚拟姬外部使用抓包软件安装用户证书，将抓包软件的CA证书从外部/data/misc/user/0/cacerts-added/
 移至虚拟姬内/system/etc/security/cacerts/  
-在外部抓取虚拟姬数据
+虚拟姬内部运行酷安，在外部抓取虚拟姬数据
 |功能|API|请求方法|请求头|请求主体|应答头|应答主体|
 |---|---|---|---|---|---|---|
 |登录|<https://account.coolapk.com/auth/loginByCoolapk？submit=1&requestHash={}&login={账号}&password={密码}&captcha={验证码}&randomNumber={}>|POST|||||
