@@ -1,7 +1,7 @@
 # Api获取方法
 简单粗暴--抓包
 ## 已Root抓包
-将抓包软件的CA证书安装为系统证书，如已安装用户证书：/data/misc/user/0/cacerts-added/下的证书移至/system/etc/security/cacerts/
+将抓包软件的CA证书安装为系统证书，如已安装为用户证书：将/data/misc/user/0/cacerts-added/下的证书移至/system/etc/security/cacerts/
 ## 无Root抓包
 使用虚拟姬  
 虚拟姬外部使用抓包软件安装用户证书，将抓包软件的CA证书从外部/data/misc/user/0/cacerts-added/
