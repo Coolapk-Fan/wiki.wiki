@@ -13,7 +13,7 @@
 |个人主页|<https://api.coolapk.com/v6/user/space?uid={UID}>|GET|||||
 |关注列表|<https://api.coolapk.com/v6/user/followList?uid={UID}>|GET|||||
 |粉丝列表|<https://api.coolapk.com/v6/user/fansList?uid={UID}>|GET|||||
-|点赞|<https://api.coolapk.com/v6/feed/like?id={动态ID}>|POST|User-Agent: {UA}<br>X-Requested-With: XMLHttpRequest<br>X-Sdk-Int: 22<br>X-Sdk-Locale: zh-CN<br>X-App-Id: com.coolapk.market<br>X-App-Token: {酷安Token}<br>X-App-Version: {酷安版本}<br>X-App-Code: {酷安内部版本号}<br>X-Api-Version: {酷安大版本}<br>X-App-Device: {}<br>X-Dark-Mode: 0<br>Content-Length: 0<br>Host: api.coolapk.com<br>Connection: Keep-Alive<br>Accept-Encoding: gzip<br>Cookie: uid={UID}; username={UserName}; token={Token}|||{<br>"data": {<br>"count": 赞数,<br>"recentLikeList": [<br>"点赞者用户名",<br>"..."<br>]<br>}}|
+|赞|点赞 <https://api.coolapk.com/v6/feed/like?id={动态ID}><br>取消点赞 <https://api.coolapk.com/v6/feed/unlike?id={动态ID}>|POST|User-Agent: {UA}<br>X-Requested-With: XMLHttpRequest<br>X-Sdk-Int: 22<br>X-Sdk-Locale: zh-CN<br>X-App-Id: com.coolapk.market<br>X-App-Token: {酷安Token}<br>X-App-Version: {酷安版本}<br>X-App-Code: {酷安内部版本号}<br>X-Api-Version: {酷安大版本}<br>X-App-Device: {}<br>X-Dark-Mode: 0<br>Content-Length: 0<br>Host: api.coolapk.com<br>Connection: Keep-Alive<br>Accept-Encoding: gzip<br>Cookie: uid={UID}; username={UserName}; token={Token}|||{<br>"data": {<br>"count": 赞数,<br>"recentLikeList": [<br>"点赞者用户名",<br>"..."<br>]<br>}}|
 |用户图文|<https://api.coolapk.com/v6/user/htmlFeedList?uid={UID}>|GET|||||
 |信息编辑|<https://api.coolapk.com/v6/account/changeProfile>|GET|||||
 |背景封面编辑|<http://coolapk-oss-avatar.oss-cn-hangzhou.aliyuncs.com/cover/{时间戳前1-2位}/{时间戳前3-4位}/{时间戳前5-6位}/{UID}_{秒时间戳}.jpg>|PUT|||||
