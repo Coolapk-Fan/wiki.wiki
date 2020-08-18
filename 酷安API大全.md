@@ -1,4 +1,4 @@
-|功能|API|请求方法|请求表头|请求主体|响应表头|响应主体|
+|功能|API|请求方法|请求报头|请求主体|响应报头|响应主体|
 |---|---|---|---|---|---|---|
 |登录|<https://account.coolapk.com/auth/loginByCoolapk？submit=1&requestHash={}&login={账号}&password={密码}&captcha={验证码}&randomNumber={}>|POST|||||
 |个人主页|<https://api.coolapk.com/v6/user/space?uid={UID}>|GET|||||
