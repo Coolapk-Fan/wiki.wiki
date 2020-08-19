@@ -15,7 +15,6 @@
 <details><summary>发布</summary></details>
 <details><summary>应用游戏</summary></details>
 <details><summary>我</summary></details>
-<details><summary>数码</summary></details>
 <li><a href=#酷安Api获取方法>酷安Api获取方法</a></li>
 
 ## 头条
