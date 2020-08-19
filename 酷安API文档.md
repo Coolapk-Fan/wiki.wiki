@@ -1,12 +1,22 @@
-# 首页
-## 关注
-请求地址:  
-请求方法：GET  
-请求头：  
-请求体：  
-成功返回：  
-失败返回：  
-## 头条
+### 首页
+<details>
+<summary>关注</summary>
+请求URL:<pre></pre>
+请求方法：<code></code><br>
+请求头：<pre></pre>
+请求体：<pre></pre>
+成功返回：<pre></pre>
+失败返回：<pre></pre>
+</details>
+<details>
+<summary>头条</summary>
+请求URL:<pre></pre>
+请求方法：<code></code><br>
+请求头：<pre></pre>
+请求体：<pre></pre>
+成功返回：<pre></pre>
+失败返回：<pre></pre>
+</details>
 ## 热榜
 ## 话题
 ## 酷图
