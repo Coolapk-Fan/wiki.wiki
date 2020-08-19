@@ -1,35 +1,19 @@
-### 首页
-<details>
-<summary>关注</summary>
-请求URL:<pre></pre>
-请求方法：<code></code><br>
-请求头：<pre></pre>
-请求体：<pre></pre>
-成功返回：<pre></pre>
-失败返回：<pre></pre>
-</details>
-<details>
-<summary>头条</summary>
-请求URL:<pre></pre>
-请求方法：<code></code><br>
-请求头：<pre></pre>
-请求体：<pre></pre>
-成功返回：<pre></pre>
-失败返回：<pre></pre>
-</details>
-## 热榜
-## 话题
-## 酷图
-## 视频
-## 问答
-## 看看号
-## 直播
-## 酷品
-# 数码
-# 发布
-# 应用游戏
-# 我
-# 其它页面
+-首页
+-关注
+-头条
+-热榜
+-话题
+-酷图
+-视频
+-问答
+-看看号
+-直播
+-酷品
+-数码
+-发布
+-应用游戏
+-我
+-其它页面
 ## 酷安Api获取方法
 简单粗暴--抓包
 ### 已Root抓包
