@@ -9,6 +9,7 @@
 # 公告
 - **尽量避免由于信息时效性而带来的页面频繁修改问题**
 - **具有争议、不合适内容需予以修改或删除（如折叠、黑号等）**
+- 勿添加 [_Sidebar.md](https://github.com/Coolapk-Fan/wiki/wiki/_new?wiki%5Bname%5D=_Sidebar) 页面
 
 # 友情链接
 - [**酷安 Wiki | Fandom**](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
