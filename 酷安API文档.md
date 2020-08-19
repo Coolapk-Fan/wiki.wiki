@@ -17,7 +17,7 @@
 - [酷安Api获取方法](#酷安Api获取方法)
 ## 头条
 请求URL:`https://api.coolapk.com/v6/main/indexV8
-`
+`  
 请求方法：`GET`
 ## 酷安Api获取方法
 简单粗暴--抓包
