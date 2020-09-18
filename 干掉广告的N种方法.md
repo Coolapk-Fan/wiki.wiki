@@ -22,7 +22,7 @@
 > 如果觉得几十M太大，若不需要使用Adguard,完全可以自行创建包名为`com.adguard.android`的“空包”，它不需要任何内容，体积可为200k以下
 #### 仅已root
 ##### 方案一
-更改hosts文件
+更改hosts文件  
 `/etc/hosts` 添加一行 `127.0.0.1 sdk.e.qq.com`
 ```bash
 su -c 'echo "127.0.0.1 sdk.e.qq.com" >> /etc/hosts'
