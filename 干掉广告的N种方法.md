@@ -2,7 +2,14 @@
 ## 1.使用非官方版
 
 # 开屏广告
-
+## 误触解决方案
+1. 杀死酷安后台，停止下载  
+2. 删除/sdcard/Android/data/com.coolapk.market/cache/com_qq_e_dowmload
+## 去除方案
+### 临时去除
+### 永久去除
+#### 已root
+#### 无root
 # 头条广告
 
 # 搜索广告
