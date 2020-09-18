@@ -15,6 +15,12 @@
 #### 通用
 
 #### 仅已root
+##### 方案一
+更改hosts文件
+`/etc/hosts` 添加一行 `127.0.0.1 sdk.e.qq.com`
+```bash
+su -c 'echo "127.0.0.1 sdk.e.qq.com" >> /etc/hosts'
+```
 # 头条广告
 
 # 搜索广告
