@@ -17,7 +17,9 @@
 使用自动跳过广告的软件
 > 编者个人不太喜欢这种方法，浪费存储空间和电
 #### 方案二
-安装
+安装[com.adguard.android](https://github.com/AdguardTeam/AdguardForAndroid/releases)
+> 在酷安10.5.3(2009041)测试有效，其它版本未测试
+> 如果觉得几十M太大，若不需要使用Adguard,完全可以自行创建包名为`com.adguard.android`的“空包”，它不需要任何内容，体积可为200k以下
 #### 仅已root
 ##### 方案一
 更改hosts文件
