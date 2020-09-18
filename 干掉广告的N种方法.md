@@ -1,3 +1,4 @@
+> Everything is a file.
 # 全局广告
 ## 方案一
 使用非官方版
