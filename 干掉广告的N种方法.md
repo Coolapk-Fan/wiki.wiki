@@ -33,7 +33,7 @@ com.skip.ads
 com.ext.star.wars                 大圣净化 - 全方位去应用广告
 com.dahuo.sunflower.xad           唐僧藏经
 me.app.xad                        一指禅- 自动关掉启动广告
-com.adguard.android               AdGuard for Android
+com.adguard.android               广告护卫:Adguard
 ```
 > 在酷安10.5.3(2009041)测试有效，其它版本未测试   
 <https://coolapkwiki.js.org/tool/adguard.apk>
