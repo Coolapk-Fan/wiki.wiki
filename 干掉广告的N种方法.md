@@ -19,14 +19,14 @@
 #### 方案二
 安装以下任一软件，您不需要任何配置以及执行，酷安会自行识别该软件是否存在，若存在，则自动关闭开屏广告
 ```
-com.wpengapp.lightstart  
-me.angeldevil.autoskip  
+com.wpengapp.lightstart           轻启动  
+me.angeldevil.autoskip            自动跳过- 跳过开屏广告  
 me.hisn.adskip  
-com.dahuo.sunflower.assistant  
-com.ypp.adskip  
-com.microfield.startUp  
-com.lgh.advertising.going  
-com.lgh.accessibilitytool  
+com.dahuo.sunflower.assistant     八戒助手- 自动点击  
+com.ypp.adskip                    ADSkip  
+com.microfield.startUp            Auto tool - 跳过广告，自动点击  
+com.lgh.advertising.going         即达-自动化点击  
+com.lgh.accessibilitytool         AT助手(skip广告.音量键切歌.护眼.双击锁屏.防撤回)
 com.su.magiclaunch  
 dc.xyn.fv  
 com.skip.ads  
