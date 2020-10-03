@@ -17,9 +17,25 @@
 使用自动跳过广告的软件
 > 编者个人不太喜欢这种方法，浪费存储空间和电
 #### 方案二
-安装[com.adguard.android](https://github.com/AdguardTeam/AdguardForAndroid/releases)，您不需要任何配置以及执行，酷安会自行识别该软件是否存在，若存在，则自动关闭开屏广告
-> 在酷安10.5.3(2009041)测试有效，其它版本未测试  
-> 如果觉得几十M太大且不需要使用Adguard,完全可以自行创建包名为`com.adguard.android`的“空包”，它不需要任何内容，体积可为10k以下  
+安装以下任一软件，您不需要任何配置以及执行，酷安会自行识别该软件是否存在，若存在，则自动关闭开屏广告
+```
+com.wpengapp.lightstart  
+me.angeldevil.autoskip  
+me.hisn.adskip  
+com.dahuo.sunflower.assistant  
+com.ypp.adskip  
+com.microfield.startUp  
+com.lgh.advertising.going  
+com.lgh.accessibilitytool  
+com.su.magiclaunch  
+dc.xyn.fv  
+com.skip.ads  
+com.ext.star.wars  
+com.dahuo.sunflower.xad  
+me.app.xad  
+com.adguard.android  
+```
+> 在酷安10.5.3(2009041)测试有效，其它版本未测试   
 <https://coolapkwiki.js.org/tool/adguard.apk>
 #### 仅已root
 ##### 方案一
