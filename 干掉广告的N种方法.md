@@ -19,7 +19,7 @@
 #### 方案二
 安装以下任一软件，您不需要任何配置以及执行，酷安会自行识别该软件是否存在，若存在，则自动关闭开屏广告
 ```
-com.wpengapp.lightstart           轻启动  
+com.wpengapp.lightstart           轻启动 - 提升APP启动速度(自动跳过)
 me.angeldevil.autoskip            自动跳过- 跳过开屏广告  
 me.hisn.adskip  
 com.dahuo.sunflower.assistant     八戒助手- 自动点击  
@@ -27,13 +27,13 @@ com.ypp.adskip                    ADSkip
 com.microfield.startUp            Auto tool - 跳过广告，自动点击  
 com.lgh.advertising.going         即达-自动化点击  
 com.lgh.accessibilitytool         AT助手(skip广告.音量键切歌.护眼.双击锁屏.防撤回)
-com.su.magiclaunch  
-dc.xyn.fv  
+com.su.magiclaunch                Magic启动Alpha - 优雅跳过广告
+dc.xyn.fv                         自动卓(自动操作+跳过广告)
 com.skip.ads  
-com.ext.star.wars  
-com.dahuo.sunflower.xad  
-me.app.xad  
-com.adguard.android  
+com.ext.star.wars                 大圣净化 - 全方位去应用广告
+com.dahuo.sunflower.xad           唐僧藏经
+me.app.xad                        一指禅- 自动关掉启动广告
+com.adguard.android               AdGuard for Android
 ```
 > 在酷安10.5.3(2009041)测试有效，其它版本未测试   
 <https://coolapkwiki.js.org/tool/adguard.apk>
