@@ -39,14 +39,21 @@ com.adguard.android               广告护卫:Adguard
 <https://coolapkwiki.js.org/tool/adguard.apk>
 #### 仅已root
 ##### 方案一
+禁用组件
+```
+com.qq.e.ads.ADActivity
+com.qq.e.ads.LandscpeADActivity
+com.qq.e.ads.PortraitADActivity
+com.qq.e.ads.RewardvideoLandscpeADActivity
+com.qq.e.ads.RewardvideoPortraitADActivity
+com.qq.e.comm.DownloadService
+```
+##### 方案二
 更改hosts文件  
 `/etc/hosts` 添加一行 `127.0.0.1 sdk.e.qq.com`
 ```bash
 su -c 'echo "127.0.0.1 sdk.e.qq.com" >> /etc/hosts'
 ```
-##### 方案二
-禁用组件
-
 
 # 头条广告
 
