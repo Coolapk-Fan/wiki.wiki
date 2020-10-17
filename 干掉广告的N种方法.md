@@ -21,7 +21,7 @@
 ```
 com.wpengapp.lightstart           轻启动 - 提升APP启动速度(自动跳过)
 me.angeldevil.autoskip            自动跳过- 跳过开屏广告  
-me.hisn.adskip  
+me.hisn.adskip                    Ad skip - 开屏广告自动跳过
 com.dahuo.sunflower.assistant     八戒助手- 自动点击  
 com.ypp.adskip                    ADSkip  
 com.microfield.startUp            Auto tool - 跳过广告，自动点击  
@@ -29,7 +29,7 @@ com.lgh.advertising.going         即达-自动化点击
 com.lgh.accessibilitytool         AT助手(skip广告.音量键切歌.护眼.双击锁屏.防撤回)
 com.su.magiclaunch                Magic启动Alpha - 优雅跳过广告
 dc.xyn.fv                         自动卓(自动操作+跳过广告)
-com.skip.ads  
+com.skip.ads                      SkipAd-跳过广告AD（免无障碍）
 com.ext.star.wars                 大圣净化 - 全方位去应用广告
 com.dahuo.sunflower.xad           唐僧藏经
 me.app.xad                        一指禅- 自动关掉启动广告
