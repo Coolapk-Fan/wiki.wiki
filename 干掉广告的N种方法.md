@@ -37,6 +37,7 @@ com.adguard.android               广告护卫:Adguard
 ```
 > 在酷安10.5.3(2009041)测试有效，其它版本未测试   
 <https://coolapkwiki.js.org/tool/adguard.apk>
+> 于11.0-beta3 (2012021)失效
 #### 仅已root
 ##### 方案一
 禁用组件
