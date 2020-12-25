@@ -12,6 +12,7 @@
 - 勿添加 [_Sidebar.md](https://github.com/Coolapk-Fan/wiki/wiki/_new?wiki%5Bname%5D=_Sidebar) 页面
 
 # 友情链接
+- [GitHub中其他酷安相关的项目](https://github.com/Coolapk-Fan/wiki/wiki/GitHub%E4%B8%AD%E5%85%B6%E4%BB%96%E9%85%B7%E5%AE%89%E7%9B%B8%E5%85%B3%E7%9A%84%E9%A1%B9%E7%9B%AE)
 - [**酷安 Wiki | Fandom**](https://coolapk.fandom.com/zh/wiki/%E9%85%B7%E5%AE%89_Wiki)（偶然发现的同名站点一枚，已年久失修，托管于[Fandom](https://www.fandom.com/explore-zh?uselang=zh)）
 - [酷安娘 - 萌娘百科](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
 - [酷安 - Wikipedia](https://zh.wikipedia.org/wiki/%E9%85%B7%E5%AE%89)
