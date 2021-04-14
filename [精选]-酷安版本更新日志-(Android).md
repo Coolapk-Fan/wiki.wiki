@@ -8,6 +8,9 @@
 >
 > **鸣谢**：感谢酷友 [@Geeyun_JY3](http://www.coolapk.com/u/1060621) 提供的部分更新日志
 >
+***
+> **公告：从`v11.1.2`版本开始，该页面仅更新正式版更新日志，不再提供`beta`及`rc`版本的日志**
+***
 
 # v11.1.2_2104021
 - 再次优化性能，减少卡顿
@@ -1504,4 +1507,3 @@ https://web.archive.org/web/20130417171133/https://www.coolapk.com/apk/com.coola
 部分历史版本下载：
 1. https://github.com/Coolapk-Fan/HistoryVersions
 2. https://www.coolapk.com/feed/18975355?shareKey=ZWRiNzgyMzNhN2M4NWVjYmUwN2Q
-```
