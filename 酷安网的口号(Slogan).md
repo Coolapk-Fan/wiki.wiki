@@ -18,6 +18,8 @@ V10：
 V11：
 玩数码，上酷安，真实有趣的数码社区
 
+酷安V12：玩数码，上酷安，真实有趣的数码社区
+
 ### 参考资料
 [1]https://zh.moegirl.org/zh-hans/%E9%85%B7%E5%AE%89%E5%A8%98  
 [2]https://www.coolapk.com/feed/5361778
