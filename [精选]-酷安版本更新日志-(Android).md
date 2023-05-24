@@ -19,7 +19,7 @@
 - 修复 私信头像变方的问题
 - 修复 个别情况下打开表情面板出错的问题
 - 修复 闲鱼链接无法打开的问题
-- *新增 评论区关键词搜索 (放大镜/绿字，类似于bilibili评论区蓝字搜索），内容指向`https://kuan.miaomiaozhe.com`，如`https://kuan.miaomiaozhe.com/kuansearch?q=iPhone`、`https://kuan.miaomiaozhe.com/item/35349`*
+- *新增 评论区关键词搜索 (放大镜/绿字，类似于bilibili评论区蓝字搜索），内容指向“喵喵折”域名`https://kuan.miaomiaozhe.com`，如`https://kuan.miaomiaozhe.com/kuansearch?q=iPhone`、`https://kuan.miaomiaozhe.com/item/35349`*
 
 # 13.1.3_2304201
 - 新增 我的装备，记录和分享你使用过的数码装备
