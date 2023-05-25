@@ -1397,9 +1397,12 @@ V8内测版
 https://www.coolapk.com/feed/5052656  
 [一张贴让你看懂酷安V8内测的变化](https://www.coolapk.com/feed/5020092)    
 *V10年代已无法登录*  			
-							
+
+# 7.9.6_S_1710201（酷安VN特别版）
+注：此版本为官方特别版，包名为`com.coolapk.market.vn`，区别于其他
+
 # 7.9.7_1708181		
-									
+
 # 7.9.5_1707183
 [百度快照](http://cache.baiducontent.com/c?m=9f65cb4a8c8507ed19fa950d100b92235c4380146d8a8d4b2c96ca5f93130a1c187bb0f97e3f41598cd27c1050f21402b9b26f6537747fe4db91df0ccabae66c38895134671cf14605d36eacdc46219560cd05feae6fa7fbb126d6f39285d04323be44727997f1fb4d7016dd1ff0033192f7c417025e60aded4772fe292674c27d57b737aaa26b7906f1e1dd2b5bc25a8f3251cef873a73e63a213d5081a5453a03aa608202532f74e57e8444a13939b5ff02b095723c15fb2c9c7a1eb399bdc9c26988bdcd92e8213e2d29cf866337145fa54a9abcba53d155272addda915d333cced9cb85b9914c0112cad2c00381fc4&p=9f769a478c9d17bc08e2952b5a&newp=9a769a479e934eae0eb7dc286153d8274e39806238d5c44324b9d71fd325001c1b69e7b121251601d5c07c6606a8495ce1f43d76341766dada9fca458ae7c460&s=cfcd208495d565ef&user=baidu&fm=sc&query=%BF%E1%B0%B2%28com%2Ecoolapk%2Emarket%29+%2D+10%2E0%2E4+%2D+%D3%A6%D3%C3+%2D+%BF%E1%B0%B2%CD%F8&qid=bd129e1500005874&p1=7)
 1. 支持网页扫描二维码跳转到酷安APP对应页面（需要搭配新网站使用，敬请期待）
@@ -1573,7 +1576,10 @@ https://web.archive.org/web/20161116055747/http://coolapk.com/apk/com.coolapk.ma
 - 5、评论支持多图，转发，回复支持发图
 - 6、4.4的酷友不好意思了，目前暂不支持  
 注：估计有人会很不爽，大家轻喷，我们会不断完善和改进，毕竟这才是v7的第一个版本	
-										
+
+# 6.10.6_1608291（酷安VM特别版）
+注：此版本为官方特别版，包名为`com.coolapk.market.vm`，区别于其他
+
 # 6.10.5_1608192	
 https://web.archive.org/web/20160927132659/http://www.coolapk.com:80/apk/com.coolapk.market
 1. 优化礼包的领取
