@@ -17,7 +17,7 @@
 - [酷安娘 - 萌娘百科](https://zh.moegirl.org/%E9%85%B7%E5%AE%89%E5%A8%98)
 - [酷安 - Wikipedia](https://zh.wikipedia.org/wiki/%E9%85%B7%E5%AE%89)
 - [Tangent-90/Coolapk-UWP: 酷安第三方UWP客户端](https://github.com/Tangent-90/Coolapk-UWP)
-- [大海的页面](https://www.1dm.top/)
+- [大海的页面](https://dahi.icu/)
 - [某部落格](https://lihua.ac.cn)
 
 # 一些[来自官方的内容](https://github.com/Coolapk-Fan/wiki/wiki/%E6%9D%A5%E8%87%AA%E5%AE%98%E6%96%B9%E7%9A%84%E5%86%85%E5%AE%B9)
