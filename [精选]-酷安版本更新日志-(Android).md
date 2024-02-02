@@ -12,6 +12,8 @@
 > **公告：从`v11.1.2`版本开始，该页面仅更新正式版更新日志，不再提供`beta`及`rc`版本的日志。在[此页面](https://github.com/Coolapk-Fan/wiki/wiki/%E5%AE%89%E5%8D%93beta%E9%83%A8%E5%88%86%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)偶尔记录[部分beta更新日志](https://github.com/Coolapk-Fan/wiki/wiki/%E5%AE%89%E5%8D%93beta%E9%83%A8%E5%88%86%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)**
 ***
 
+# 14.0.1 (2402021)
+
 # 14.0.0 (2401171)
 V14正式版
 - 全新发布方式，**大封面和九宫格自由选择**
