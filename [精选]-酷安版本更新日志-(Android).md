@@ -12,7 +12,7 @@
 > **公告：从`v11.1.2`版本开始，该页面仅更新正式版更新日志，不再提供`beta`及`rc`版本的日志。在[此页面](https://github.com/Coolapk-Fan/wiki/wiki/%E5%AE%89%E5%8D%93beta%E9%83%A8%E5%88%86%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)偶尔记录[部分beta更新日志](https://github.com/Coolapk-Fan/wiki/wiki/%E5%AE%89%E5%8D%93beta%E9%83%A8%E5%88%86%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)**
 ***
 
-#酷安 14.3.0
+# 酷安 14.3.0
 新版特性
 - 新增 搜索动态时默认支持模糊搜索，同时支持精确搜索，通过下拉菜单筛选
 
