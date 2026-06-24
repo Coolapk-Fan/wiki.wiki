@@ -1,3 +1,7 @@
+> 参考来源：
+> 1. [酷安开发 @搞鸿蒙的陳冠希 的动态](https://www.coolapk.com/u/1765104)
+> 2. [酷安 - NEXT Store](https://next.vcck.cn/app/C5765880207855187981)
+
 # 6.4.6正式版
 
 问题修复：
@@ -52,3 +56,4 @@ https://appgallery.huawei.com/apptest/6sKfPbhkoBj
 - 优化信息流动态图片的圆角
 - 优化部分大封面实况的视频显示效果
 - 优化实况视频压缩逻辑
+
